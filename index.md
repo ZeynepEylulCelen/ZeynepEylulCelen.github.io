@@ -1,5 +1,5 @@
 ---
-title: Zeynep Eylül Çelen
+title: ZEYNEP EYLÜL ÇELEN
 ---
 
 # Hi, I'm Zeynep Eylül Çelen 👋
